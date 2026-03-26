@@ -1,0 +1,35 @@
+public class Funcionario {
+
+    private String nome;
+    private String departamento;
+    private double salario;
+    private String dataEntrada;
+    private String rg;
+    private boolean ativo;
+
+    public Funcionario(String nome, String departamento, double salario, String dataEntrada, String rg) {
+        this.nome = nome;
+        this.departamento = departamento;
+        this.salario = salario;
+        this.dataEntrada = dataEntrada;
+        this.rg = rg;
+        this.ativo = true;
+    }
+
+    public String getNome() {
+        return nome;
+    }
+
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
+
+    public String getDepartamento() {
+        return departamento;
+    }
+
+    public void setDepartamento(String departamento) {
+        this.departamento = departamento;
+    }
+
+   
